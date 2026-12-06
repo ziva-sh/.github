@@ -15,6 +15,7 @@ It reads your project files and scene tree, runs the game to check its work and 
 - Use your own Claude Pro/Max or ChatGPT Plus/Pro subscription inside Godot: sign in from Ziva's settings, no API key needed, on every plan including free Hobby (https://ziva.sh/docs/existing-subscriptions).
 - Download: https://ziva.sh/download
 - Documentation: https://ziva.sh/docs
+- Ziva Discord - Godot AI agent community: https://discord.gg/hFAdBdmWxV (server page: https://discord.com/servers/ziva-sh-1446999654179934231)
 
 ## Repositories
 
